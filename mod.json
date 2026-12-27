@@ -3,11 +3,7 @@
   "gd": { "android": "2.2091" },
   "id": "zickco77.free_cheats",
   "name": "Free Cheats",
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "developer": "ZickCo77",
-  "description": "NoClip, GodMode, Fly",
-  "settings": {
-    "godmode": { "type": "bool", "name": "NoClip / GodMode", "default": true },
-    "fly": { "type": "bool", "name": "Fly", "default": false }
-  }
+  "description": "NoClip, Fly, GodMode, All Skins"
 }
